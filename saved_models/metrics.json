@@ -1,0 +1,42 @@
+{
+  "LogisticRegression": {
+    "Accuracy": 0.8457,
+    "AUC": 0.9079,
+    "Precision": 0.4182,
+    "Recall": 0.8147,
+    "F1": 0.5527,
+    "MCC": 0.5092
+  },
+  "DecisionTree": {
+    "Accuracy": 0.8951,
+    "AUC": 0.7821,
+    "Precision": 0.5667,
+    "Recall": 0.4376,
+    "F1": 0.4939,
+    "MCC": 0.4409
+  },
+  "KNN": {
+    "Accuracy": 0.8962,
+    "AUC": 0.8277,
+    "Precision": 0.599,
+    "Recall": 0.3403,
+    "F1": 0.434,
+    "MCC": 0.4001
+  },
+  "GaussianNB": {
+    "Accuracy": 0.8548,
+    "AUC": 0.8101,
+    "Precision": 0.4059,
+    "Recall": 0.5198,
+    "F1": 0.4559,
+    "MCC": 0.3774
+  },
+  "RandomForest": {
+    "Accuracy": 0.862,
+    "AUC": 0.9244,
+    "Precision": 0.4507,
+    "Recall": 0.8204,
+    "F1": 0.5818,
+    "MCC": 0.5401
+  }
+}
